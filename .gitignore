@@ -1,0 +1,19 @@
+# Build artifacts
+project1/build/
+*.o
+*.a
+video_filter
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Saved video captures
+video_capture_*.jpg
+*.png
+*.mp4
+*.avi
